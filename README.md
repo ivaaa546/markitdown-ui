@@ -4,7 +4,7 @@
 
 ---
 
-## ✨ Características Principales
+## Características Principales
 
 - 📂 **Soporte Multiformato:** Convierte archivos `PDF`, `Word (.docx)`, `Excel (.xlsx)`, `PowerPoint (.pptx)`, `Imágenes` y `HTML` a Markdown limpio.
 - 👁️ **Previsualización Instantánea:** Visualiza el resultado en Markdown y su vista renderizada antes de descargar.
